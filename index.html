@@ -1,0 +1,24 @@
+<!doctype html><html lang="hu"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><title>Házikassza</title>
+<link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon.png">
+<style>
+body{margin:0;font:16px system-ui;background:#f8f9f4;color:#3d4030;padding-bottom:90px}
+header{background:#629f87;color:#fff;text-align:center;padding:calc(env(safe-area-inset-top) + 14px) 12px 14px;border-radius:0 0 24px 24px}
+header b{display:block;font-size:26px}
+.c{background:#fff;margin:10px;padding:12px;border-radius:14px;box-shadow:0 1px 6px #0002}
+.r{display:flex;gap:8px;align-items:center}.r>span:nth-child(2){flex:1}
+.i{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-size:20px;flex:none}
+input,select,button{font:inherit;padding:10px;border-radius:10px;border:1px solid #ccd;box-sizing:border-box}
+label{display:block;margin:8px 0}label input:not([type=checkbox]),label select{width:100%}
+button{background:#fff}.p{background:#fcc22c;border:0;width:100%;margin-top:8px}
+.tabs{display:flex;gap:6px;margin:10px}.tabs button{flex:1}.on{background:#629f87;color:#fff}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:#fff;padding-bottom:env(safe-area-inset-bottom)}
+nav button{flex:1;border:0;font-size:11px;padding:8px 0}
+dialog{border:0;border-radius:16px;width:92%;max-height:85vh}
+summary{list-style:none}
+</style></head><body><div id="app"></div><nav id="nav"></nav><dialog id="dlg"></dialog>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script src="config.js"></script><script src="app.js"></script></body></html>
